@@ -10,10 +10,10 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 
-## [oswald-homelab](https://github.com/jonahgcarpenter/oswald-homelab)
-> ![Description](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fjonahgcarpenter%2Foswald-homelab&query=%24.description&label=&style=flat&color=313244)
+## [homelab](https://github.com/jonahgcarpenter/homelab)
+> ![Description](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fjonahgcarpenter%2Fhomelab&query=%24.description&label=&style=flat&color=313244)
 >
-> ![Top Lang](https://img.shields.io/github/languages/top/jonahgcarpenter/oswald-homelab) ![Commits](https://img.shields.io/github/commit-activity/m/jonahgcarpenter/oswald-homelab?label=Commit%20Activity)
+> ![Top Lang](https://img.shields.io/github/languages/top/jonahgcarpenter/homelab) ![Commits](https://img.shields.io/github/commit-activity/m/jonahgcarpenter/homelab?label=Commit%20Activity)
 
 ## [oswald-ai](https://github.com/jonahgcarpenter/oswald-ai)
 > ![Description](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fjonahgcarpenter%2Foswald-ai&query=%24.description&label=&style=flat&color=313244)
