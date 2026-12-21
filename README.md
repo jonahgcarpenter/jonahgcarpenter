@@ -25,7 +25,5 @@
 >
 > ![Top Lang](https://img.shields.io/github/languages/top/jonahgcarpenter/nestledger) ![Commits](https://img.shields.io/github/commit-activity/m/jonahgcarpenter/nestledger?label=Commit%20Activity)
 
-## [aprilslilpugs](https://github.com/jonahgcarpenter/aprilslilpugs)
-> ![Description](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fjonahgcarpenter%2Faprilslilpugs&query=%24.description&label=&style=flat&color=313244)
 >
 > ![Top Lang](https://img.shields.io/github/languages/top/jonahgcarpenter/aprilslilpugs) ![Commits](https://img.shields.io/github/commit-activity/m/jonahgcarpenter/aprilslilpugs?label=Commit%20Activity) [![Website](https://img.shields.io/badge/Website-Visit_Site-2ea44f?logo=google-chrome&logoColor=white)](https://www.aprilslilpugs.com)
